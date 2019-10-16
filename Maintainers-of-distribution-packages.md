@@ -53,4 +53,4 @@ Efraim Flashner <efraim@flashner.co.il>
 
 [@millak](https://github.com/millak)
 
-http://slackbuilds.org/repository/14.2/libraries/libtomcrypt/
+https://guix.gnu.org/packages/libtommath-1.1.0/
