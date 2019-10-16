@@ -36,6 +36,8 @@ https://build.opensuse.org/package/show/math/libtommath
 ## Mageia
 Dan Fandrich danf@mageia.org
 
+[@dfandrich](https://github.com/dfandrich)
+
 https://madb.mageia.org/package/show/application/0/name/libtommath1 \
 http://svnweb.mageia.org/packages/cauldron/libtommath
 
