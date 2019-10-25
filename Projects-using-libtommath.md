@@ -1,3 +1,6 @@
+boost multiprecision
+https://github.com/boostorg/multiprecision
+
 Cyclone
 https://github.com/justinethier/cyclone
 
