@@ -13,7 +13,7 @@ https://github.com/heimdal/heimdal
 libtomcrypt
 https://github.com/libtom/libtomcrypt
 
-libtorrent
+libtorrent (up to RC_1_1)
 https://github.com/arvidn/libtorrent
 
 MoarVM
