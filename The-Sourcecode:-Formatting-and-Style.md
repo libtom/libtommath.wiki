@@ -8,6 +8,17 @@ The basic formatting&mdash;the placing of braces, how many spaces and where, etc
 
 All block statements besides the case in a switch-case shall be in braces, even one-liners.
 
+## Parentheses
+
+ - Individual statements in an `if` expression shall be put in parentheses. Example:
+   ```c
+      if ((a > 0) && (a < 42) && ((a & 0x1) == 0)) ...
+   ```
+ - The conditional statement in a ternary operator shall be put in parentheses. Example:
+   ```c
+      a = (b < 0) ? -1 : 1;
+   ```
+
 ## Exception - Error handling
 
 The error-handling is normally done with a `goto` to the end. That `goto` has to be at the same line as the error-check itself and without the curly braces. The goto shall be aligned. Example:
