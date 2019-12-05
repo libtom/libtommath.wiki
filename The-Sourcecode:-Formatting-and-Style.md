@@ -18,6 +18,12 @@ All block statements besides the case in a switch-case shall be in braces, even 
    ```c
       a = (b < 0) ? -1 : 1;
    ```
+ - No overly excessive fencing. Examples for excessive fencing:
+   ```c
+      a = x + (y * z);
+      b = (((a + (b / c)) - (d * e)) + (3 / 2));
+      c = (x - y) - z;
+   ```
 
 ## Exception - Error handling
 
