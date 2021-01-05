@@ -255,7 +255,9 @@ user@debians390x:~/GITHUB/libtommath$ gcc -dM -E -x c /dev/null | grep LDBL
 
 <ul>
 <li> <a href="http://www.gnu.org/software/gcc/">GCC</a></li>
-<li> <a href="http://clang.org/">clang</a> </li>
+<li> <a href="http://clang.org/">clang</a><br>
+Versions greater than 7 with optimizations greater than <code>-O0</code> need a newer version of <a href="https://valgrind.org/">Valgrind</a>. Version 3.14.0 works, newer ones are recommended. Version 3.13.0, which does not work is in Ubuntu "bionic", 3.15.0 in Ubuntu "focal" and 3.16.1 is in Ubuntu "groovy".
+</li>
 <li> <a href="https://software.intel.com/en-us/blogs/2013/01/03/free-intel-c-compilers-for-students-and-related-parallel-programming-tools">Intel compiler ICC</a> version used was 19.0.2.187 20190117 <br>
    The makefiles assume a GCC compatible compiler which ICC is. Mostly. Just do a `CC=/path/to/bin/icc make` to build the static and CC=/path/to/bin/icc make -f makefile.shared` to build the shared library.
 
