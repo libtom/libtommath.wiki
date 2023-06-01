@@ -27,11 +27,11 @@ https://www.freshports.org/math/libtommath \
 https://github.com/freebsd/freebsd-ports/tree/master/math/libtommath
 
 ## OpenSuse
-Darin Perusich darin@darins.net
+Dominique Leuenberger dleuenberger@suse.com
 
-[@deadpoint](https://github.com/deadpoint)
+[@DimStar77](https://github.com/DimStar77)
 
-https://build.opensuse.org/package/show/math/libtommath
+https://build.opensuse.org/package/show/openSUSE:Factory/libtommath
 
 ## Mageia
 Dan Fandrich danf@mageia.org
