@@ -12,9 +12,9 @@ Dominique Dumont
 https://packages.debian.org/sid/libtommath-dev
 
 ## Fedora
-Simone Caronni negativo17@gmail.com
+Frantisek Sumsal rantisek@sumsal.cz
 
-[@scaronni](https://github.com/scaronni)
+[@mrc0mmand](https://github.com/mrc0mmand)
 
 http://koji.fedoraproject.org/koji/packageinfo?packageID=4701
 
